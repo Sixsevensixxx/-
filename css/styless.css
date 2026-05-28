@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik+Doodle+Triangles&display=swap');
+body{
+     background-color: rgba(94, 230, 49, 0.745) ;
+    font-family: "Rubik Doodle Triangles", system-ui;
+    font-family: "Press Start 2P", system-ui;
+    font-size: 20px;
+    background-image:url("../leaves (2).webp") ;
+    background-repeat:repeat;
+    }
+body {
+
+    color: rgb(53, 70, 169);
+h2{
+    /*border: 1px solid rgb(212, 152, 152); */
+    border-bottom: 5px solid rgb(212, 152, 152) ;
+    width: 30%;
+
+}
+p:nth-child(2n + 1) {
+    background-color: rgba(133, 230, 172, 0.256);  
+}
+#main_picture{
+    width: 300px;
+    height: 300px;
+
+}
+#second_picture{
+    width: 1500px;
+    height: 100px;
+}
+.p_with_frame{
+    border: 5px solid rgb(118, 217, 123);
+}
+img:hover{
+    height: 80% !important;
+
+}
+p:hover{
+    background-color: rgb(146, 241, 145);
+}
+}
